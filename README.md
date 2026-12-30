@@ -19,3 +19,7 @@ node scripts/hello.js
 
 运行后会输出 `Hello from maduoduo GitHub demo`。
 
+## 环境要求
+
+Node.js 18 及以上，无需安装额外依赖。
+
