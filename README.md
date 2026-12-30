@@ -10,3 +10,16 @@
 - 两条 Issue，用来观察看板的筛选和详情。
 - 一个 Pull Request，用来观察 PR 状态、分支和合并操作。
 - 一个小的示例脚本 `scripts/hello.js`。
+
+## 使用说明
+
+```bash
+node scripts/hello.js
+```
+
+运行后会输出 `Hello from maduoduo GitHub demo`。
+
+## 环境要求
+
+Node.js 18 及以上，无需安装额外依赖。
+
